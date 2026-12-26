@@ -1,0 +1,81 @@
+{
+ "last_bar": "2026-12-25",
+ "assets": {
+  "^GSPC": {
+   "status": "ENTRY TODAY",
+   "stop": 7194.11689453125
+  },
+  "XRP-USD": {
+   "status": "ENTRY TODAY",
+   "stop": 0.7563150823116302
+  },
+  "ETH-USD": {
+   "status": "ENTRY TODAY",
+   "stop": 1413.2389404296875
+  },
+  "NFLX": {
+   "status": "IN TRADE",
+   "stop": 58.66500015258789
+  },
+  "^NDX": {
+   "status": "IN TRADE",
+   "stop": 26116.027734375
+  },
+  "XLK": {
+   "status": "IN TRADE",
+   "stop": 156.5627027090424
+  },
+  "ZS=F": {
+   "status": "IN TRADE",
+   "stop": 1248.925
+  },
+  "ZC=F": {
+   "status": "NEAR ENTRY",
+   "stop": null
+  },
+  "BTC-USD": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "XLE": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "^N225": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "AAPL": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "SMH": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "JPM": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "GC=F": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "MSFT": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "LLY": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "TSLA": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "NVDA": {
+   "status": "WATCH",
+   "stop": null
+  }
+ }
+}
