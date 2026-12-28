@@ -1,17 +1,9 @@
 {
- "last_bar": "2026-12-25",
+ "last_bar": "2026-12-27",
  "assets": {
   "^GSPC": {
    "status": "ENTRY TODAY",
    "stop": 7194.11689453125
-  },
-  "XRP-USD": {
-   "status": "ENTRY TODAY",
-   "stop": 0.7563150823116302
-  },
-  "ETH-USD": {
-   "status": "ENTRY TODAY",
-   "stop": 1413.2389404296875
   },
   "NFLX": {
    "status": "IN TRADE",
@@ -29,12 +21,16 @@
    "status": "IN TRADE",
    "stop": 1248.925
   },
+  "ETH-USD": {
+   "status": "IN TRADE",
+   "stop": 1413.4913330078125
+  },
+  "XRP-USD": {
+   "status": "IN TRADE",
+   "stop": 0.7563150823116302
+  },
   "ZC=F": {
    "status": "NEAR ENTRY",
-   "stop": null
-  },
-  "BTC-USD": {
-   "status": "WATCH",
    "stop": null
   },
   "XLE": {
@@ -42,6 +38,10 @@
    "stop": null
   },
   "^N225": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "BTC-USD": {
    "status": "WATCH",
    "stop": null
   },
