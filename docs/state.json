@@ -1,5 +1,5 @@
 {
- "last_bar": "2026-12-28",
+ "last_bar": "2026-12-29",
  "assets": {
   "^GSPC": {
    "status": "IN TRADE",
@@ -13,31 +13,27 @@
    "status": "IN TRADE",
    "stop": 156.5627027090424
   },
-  "NFLX": {
+  "ZS=F": {
    "status": "IN TRADE",
-   "stop": 58.66500015258789
+   "stop": 1248.925
   },
   "ETH-USD": {
    "status": "IN TRADE",
    "stop": 1447.1474609375
   },
-  "ZS=F": {
+  "NFLX": {
    "status": "IN TRADE",
-   "stop": 1248.925
+   "stop": 58.66500015258789
   },
   "XLE": {
-   "status": "WATCH",
+   "status": "NEAR ENTRY",
    "stop": null
   },
   "ZC=F": {
-   "status": "WATCH",
+   "status": "NEAR ENTRY",
    "stop": null
   },
   "^N225": {
-   "status": "WATCH",
-   "stop": null
-  },
-  "BTC-USD": {
    "status": "WATCH",
    "stop": null
   },
@@ -45,7 +41,11 @@
    "status": "WATCH",
    "stop": null
   },
-  "SMH": {
+  "BTC-USD": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "MSFT": {
    "status": "WATCH",
    "stop": null
   },
@@ -53,7 +53,11 @@
    "status": "WATCH",
    "stop": null
   },
-  "MSFT": {
+  "SMH": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "LLY": {
    "status": "WATCH",
    "stop": null
   },
@@ -62,10 +66,6 @@
    "stop": null
   },
   "GC=F": {
-   "status": "WATCH",
-   "stop": null
-  },
-  "LLY": {
    "status": "WATCH",
    "stop": null
   },
