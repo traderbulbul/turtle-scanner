@@ -1,35 +1,39 @@
 {
- "last_bar": "2026-12-30",
+ "last_bar": "2026-12-31",
  "assets": {
+  "BTC-USD": {
+   "status": "ENTRY TODAY",
+   "stop": 46398.1
+  },
+  "ZS=F": {
+   "status": "IN TRADE",
+   "stop": 1248.925
+  },
   "^GSPC": {
    "status": "IN TRADE",
    "stop": 7194.11689453125
   },
   "^NDX": {
    "status": "IN TRADE",
-   "stop": 26116.027734375
-  },
-  "ZS=F": {
-   "status": "IN TRADE",
-   "stop": 1248.925
-  },
-  "XLK": {
-   "status": "IN TRADE",
-   "stop": 156.5627027090424
-  },
-  "NFLX": {
-   "status": "IN TRADE",
-   "stop": 58.66500015258789
+   "stop": 26715.66015625
   },
   "ETH-USD": {
    "status": "IN TRADE",
    "stop": 1447.1474609375
   },
-  "^N225": {
+  "XLK": {
+   "status": "IN TRADE",
+   "stop": 160.2558216090019
+  },
+  "NFLX": {
+   "status": "IN TRADE",
+   "stop": 59.22999954223633
+  },
+  "XLE": {
    "status": "NEAR ENTRY",
    "stop": null
   },
-  "XLE": {
+  "^N225": {
    "status": "NEAR ENTRY",
    "stop": null
   },
@@ -45,19 +49,7 @@
    "status": "WATCH",
    "stop": null
   },
-  "BTC-USD": {
-   "status": "WATCH",
-   "stop": null
-  },
   "JPM": {
-   "status": "WATCH",
-   "stop": null
-  },
-  "SMH": {
-   "status": "WATCH",
-   "stop": null
-  },
-  "LLY": {
    "status": "WATCH",
    "stop": null
   },
@@ -65,11 +57,19 @@
    "status": "WATCH",
    "stop": null
   },
-  "XRP-USD": {
+  "LLY": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "SMH": {
    "status": "WATCH",
    "stop": null
   },
   "TSLA": {
+   "status": "WATCH",
+   "stop": null
+  },
+  "XRP-USD": {
    "status": "WATCH",
    "stop": null
   },
